@@ -100,4 +100,4 @@ Peripheral/Working/Core tiers so what you actually reuse stays near the top.
 
 ## License
 
-MIT © Raito
+MIT © Right5963
