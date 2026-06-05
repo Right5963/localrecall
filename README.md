@@ -1,5 +1,6 @@
 # localrecall
 
+[![CI](https://github.com/Right5963/localrecall/actions/workflows/ci.yml/badge.svg)](https://github.com/Right5963/localrecall/actions/workflows/ci.yml)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
 
